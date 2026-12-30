@@ -84,7 +84,7 @@ export const AboutPrincipal: React.FC = () => {
                   </div>
                 </div>
                 <span className="text-xs font-semibold px-3 py-1.5 rounded-full bg-[#D49A2A]/20 text-[#E5A93C] border border-[#D49A2A]/30">
-                  Est. Excellence
+                  Est. 2013 • 13+ Years
                 </span>
               </div>
             </div>

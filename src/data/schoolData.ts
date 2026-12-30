@@ -42,15 +42,16 @@ export const SCHOOL_INFO = {
   name: 'Magnum Opus School',
   shortName: 'Magnum Opus',
   tagline: 'Excellence in Character, Curiosity & Craft',
-  address: 'Fardahani, Pachganwa, Gorakhpur, Uttar Pradesh',
-  landmark: 'Near Pachganwa Chauraha, Fardahani Road, Gorakhpur',
+  address: 'Fardahani, Pachganwa, Gorakhpur, Uttar Pradesh — 273165',
+  landmark: 'Fardahani, Pachganwa, Gorakhpur (PIN 273165)',
+  established: '2013',
   session: '2026–27',
-  phone: '+91 98390 00000',
-  admissionsPhone: '+91 98390 11111',
+  phone: '+91 99353 20056',
+  admissionsPhone: '+91 99353 20056',
   email: 'admissions@magnumopusschool.edu.in',
   timings: 'Mon – Sat • 7:45 AM to 2:00 PM',
   officeHours: 'Mon – Sat • 8:30 AM to 4:00 PM',
-  whatsappNumber: '919839000000',
+  whatsappNumber: '919935320056',
 };
 
 export const ANNOUNCEMENTS = [
@@ -311,7 +312,8 @@ export const NOTICES: NoticeItem[] = [
 
 export const DISCLOSURE_ITEMS = [
   { label: 'Name of the School', value: 'Magnum Opus School' },
-  { label: 'Location & Address', value: 'Fardahani, Pachganwa, Gorakhpur, Uttar Pradesh' },
+  { label: 'Year of Establishment', value: '2013 (13+ Years of Academic Trust)' },
+  { label: 'Location & Address', value: 'Fardahani, Pachganwa, Gorakhpur, U.P. — 273165' },
   { label: 'Curriculum Pattern', value: 'CBSE Pattern (English Medium • Co-Educational)' },
   { label: 'Classes Offered', value: 'Nursery to Class XII (Science, Commerce & Humanities)' },
   { label: 'Campus Safety', value: '100% CCTV Monitored, Fire NOC & RO Drinking Water' },
