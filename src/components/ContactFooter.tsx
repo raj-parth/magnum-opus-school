@@ -168,7 +168,15 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({ onOpenAdmission })
           Call
         </a>
         <a
-          href={`https://wa.me/${SCHOOL_INFO.whatsappNumber}`}
+          href={`https://wa.me/${SCHOOL_INFO.whatsappNumber}?text=${encodeURIComponent(
+            [
+              `*ADMISSION ENQUIRY — ${SCHOOL_INFO.session}*`,
+              `*${SCHOOL_INFO.name}*`,
+              `Fardahani, Pachganwa, Gorakhpur`,
+              ``,
+              `Namaste! Please share admission details, fee structure, and campus visit timings.`,
+            ].join('\n')
+          )}`}
           target="_blank"
           rel="noreferrer"
           className="flex items-center justify-center gap-1.5 bg-[#1E6B52] text-white text-xs font-semibold px-3.5 py-2.5 rounded-xl"

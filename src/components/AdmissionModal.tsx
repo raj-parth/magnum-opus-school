@@ -41,11 +41,19 @@ export const AdmissionModal: React.FC<AdmissionModalProps> = ({
   };
 
   const whatsappText = encodeURIComponent(
-    `Namaste Magnum Opus School! I would like admission details for ${
-      studentName || 'my child'
-    } (Class: ${grade}). Parent: ${parentName || 'Parent'}, Phone: ${phone || 'N/A'}, Area: ${
-      locality || 'Gorakhpur'
-    }.`
+    [
+      `*ADMISSION ENQUIRY — ${SCHOOL_INFO.session}*`,
+      `*${SCHOOL_INFO.name}*`,
+      `Fardahani, Pachganwa, Gorakhpur`,
+      ``,
+      `*Student Name:* ${studentName || 'Not provided'}`,
+      `*Class Applied:* ${grade}`,
+      `*Parent / Guardian:* ${parentName || 'Not provided'}`,
+      `*Mobile Number:* ${phone || 'Not provided'}`,
+      `*Village / Locality:* ${locality || 'Gorakhpur'}`,
+      ``,
+      `Namaste! Please share the admission details, fee structure, and a convenient time for a campus visit.`,
+    ].join('\n')
   );
 
   return (
