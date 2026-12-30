@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Phone, ArrowUpRight, Sparkles, MapPin } from 'lucide-react';
-import { ANNOUNCEMENTS, SCHOOL_INFO } from '../data/schoolData';
+import { Menu, X, Phone, ArrowUpRight, MapPin } from 'lucide-react';
+import { SCHOOL_INFO } from '../data/schoolData';
 
 interface NavbarProps {
   onOpenAdmission: (defaultGrade?: string) => void;
@@ -28,19 +28,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAdmission }) => {
 
   return (
     <header className="sticky top-0 z-40 w-full">
-      {/* Live Announcement Marquee */}
-      <div className="bg-[#0B1F3A] text-[#FAF8F5] border-b border-[#D49A2A]/25 text-xs py-2 overflow-hidden">
-        <div className="animate-marquee flex items-center gap-10">
-          {[...ANNOUNCEMENTS, ...ANNOUNCEMENTS].map((item, idx) => (
-            <span key={idx} className="inline-flex items-center gap-2.5 tracking-wide">
-              <Sparkles className="w-3.5 h-3.5 text-[#E5A93C] shrink-0" />
-              <span className="font-medium">{item}</span>
-              <span className="text-[#D49A2A]/50">•</span>
-            </span>
-          ))}
-        </div>
-      </div>
-
       {/* Main Navigation */}
       <nav
         className={`transition-all duration-300 ${

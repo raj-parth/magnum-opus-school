@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://magnum-opus-school.vercel.app/sitemap.xml

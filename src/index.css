@@ -7,7 +7,7 @@
   }
 
   html {
-    scroll-padding-top: 7rem;
+    scroll-padding-top: 5.5rem;
     width: 100%;
     overflow-x: hidden;
   }
@@ -23,25 +23,6 @@
   h1, h2, h3, .font-display {
     font-family: var(--font-serif);
   }
-}
-
-@keyframes marquee {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-marquee {
-  display: inline-flex;
-  white-space: nowrap;
-  animation: marquee 34s linear infinite;
-}
-
-.animate-marquee:hover {
-  animation-play-state: paused;
 }
 
 @keyframes floatSlow {
