@@ -15,7 +15,7 @@ interface ContactFooterProps {
 }
 
 export const ContactFooter: React.FC<ContactFooterProps> = ({ onOpenAdmission }) => {
-  const mapQuery = encodeURIComponent('Fardahani, Pachganwa, Gorakhpur, Uttar Pradesh');
+  const mapQuery = encodeURIComponent('Magnum Opus School, Fardhani, Uttar Pradesh 273165');
 
   return (
     <>
@@ -111,7 +111,7 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({ onOpenAdmission })
                   referrerPolicy="no-referrer-when-downgrade"
                 />
                 <a
-                  href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
+                  href={SCHOOL_INFO.googleMapsUrl}
                   target="_blank"
                   rel="noreferrer"
                   className="absolute bottom-4 right-4 inline-flex items-center gap-1.5 bg-[#0B1F3A] text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg border border-white/20 hover:bg-[#16325C]"

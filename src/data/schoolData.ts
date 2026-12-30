@@ -49,8 +49,9 @@ export const SCHOOL_INFO = {
   phone: '+91 99353 20056',
   admissionsPhone: '+91 99353 20056',
   email: 'admissions@magnumopusschool.edu.in',
-  timings: 'Mon – Sat • 7:45 AM to 2:00 PM',
-  officeHours: 'Mon – Sat • 8:30 AM to 4:00 PM',
+  timings: 'Mon – Sat • 9:00 AM to 3:00 PM (Sun Closed)',
+  officeHours: 'Mon – Sat • 9:00 AM to 3:00 PM',
+  googleMapsUrl: 'https://share.google/I7Q27LbJiLtZTn4ZE',
   whatsappNumber: '919935320056',
 };
 
@@ -316,7 +317,7 @@ export const DISCLOSURE_ITEMS = [
   { label: 'Location & Address', value: 'Fardahani, Pachganwa, Gorakhpur, U.P. — 273165' },
   { label: 'Curriculum Pattern', value: 'CBSE Pattern (English Medium • Co-Educational)' },
   { label: 'Classes Offered', value: 'Nursery to Class XII (Science, Commerce & Humanities)' },
-  { label: 'Campus Safety', value: '100% CCTV Monitored, Fire NOC & RO Drinking Water' },
+  { label: 'Campus Safety & Accessibility', value: '100% CCTV, Fire NOC, RO Water & Wheelchair-Accessible Campus' },
   { label: 'Building & Transport Safety', value: 'Certified Earthquake-Resistant Structure & GPS Fleet' },
 ];
 
